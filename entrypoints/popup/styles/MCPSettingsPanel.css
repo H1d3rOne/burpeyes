@@ -1,0 +1,174 @@
+.mcp-panel {
+  width: 420px;
+  max-width: 90vw;
+  background: #1e1e2e;
+  color: #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  font-size: 13px;
+}
+
+.mcp-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mcp-panel-header h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.mcp-close {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.mcp-close:hover {
+  color: #fff;
+}
+
+.mcp-panel-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mcp-intro {
+  margin: 0;
+  line-height: 1.6;
+  color: #b0b0c0;
+}
+
+.mcp-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+}
+
+.mcp-toggle-row input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: #4ea8de;
+  cursor: pointer;
+}
+
+.mcp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mcp-field span {
+  color: #ccc;
+  font-weight: 500;
+}
+
+.mcp-field input {
+  background: #14141f;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  padding: 8px 10px;
+  color: #e0e0e0;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.mcp-field input:focus {
+  outline: none;
+  border-color: #4ea8de;
+}
+
+.mcp-field input:disabled {
+  opacity: 0.5;
+}
+
+.mcp-field small {
+  color: #888;
+  font-size: 11px;
+}
+
+.mcp-hint {
+  background: rgba(78, 168, 222, 0.1);
+  border-left: 3px solid #4ea8de;
+  padding: 10px 12px;
+  border-radius: 4px;
+  line-height: 1.6;
+  color: #b8d8ee;
+}
+
+.mcp-hint code {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 11px;
+}
+
+.mcp-doc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 8px;
+  color: #4ea8de;
+  text-decoration: none;
+}
+
+.mcp-doc-link:hover {
+  text-decoration: underline;
+}
+
+.mcp-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+
+.mcp-message.success {
+  background: rgba(76, 175, 80, 0.15);
+  color: #a5d6a7;
+}
+
+.mcp-message.error {
+  background: rgba(244, 67, 54, 0.15);
+  color: #ef9a9a;
+}
+
+.mcp-save {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #4ea8de;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.mcp-save:hover {
+  background: #3d94c8;
+}
+
+.mcp-save:disabled {
+  opacity: 0.6;
+  cursor: default;
+}

@@ -1,0 +1,22 @@
+{
+  "name": "burpeyes-mcp-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP Bridge：把 BurpEyes 扩展的抓包能力暴露为 MCP 工具",
+  "main": "src/index.js",
+  "bin": {
+    "burpeyes-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

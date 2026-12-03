@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "burpeyes": {
+      "command": "node",
+      "args": [
+        "/Users/Apple/Documents/Projects/Github/My/BurpEyes/mcp-bridge/src/index.js"
+      ],
+      "env": {
+        "BURPEYES_BRIDGE_PORT": "18765",
+        "BURPEYES_BRIDGE_TOKEN": "burpeyes-local-bridge"
+      }
+    }
+  }
+}
